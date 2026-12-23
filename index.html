@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>lliinn1106lin — 個人網站</title>
+  <meta name="description" content="歡迎來到我的個人網站，這裡展示我的自我介紹、技能與精選作品。" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="主要導覽">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        lliinn1106lin
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">關於我</a>
+        <a href="#projects">作品連結</a>
+        <a href="#contact">聯絡方式</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切換深淺色主題" title="切換主題">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container reveal">
+      <p class="eyebrow">HELLO, WORLD</p>
+      <h1>嗨，我是 <span class="accent">lliinn1106lin</span></h1>
+      <p class="hero-subtitle">
+        喜歡探索新技術、動手做出簡潔實用的小作品。<br class="hide-mobile" />
+        這是我在 GitHub 上的第一個個人網頁。
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">瀏覽作品</a>
+        <a href="https://github.com/lliinn1106lin" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+          前往 GitHub
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section container reveal">
+      <div class="section-header">
+        <p class="section-label">ABOUT</p>
+        <h2>自我介紹</h2>
+      </div>
+      <div class="about-card">
+        <p>
+          我熱衷於學習網頁開發與日常自動化工具，享受從零開始把想法變成實際可用的頁面與專案的過程。
+          這個網站採用純 HTML、CSS 與 JavaScript 建置，保持輕量、清爽且支援手機版面。
+        </p>
+        <p>
+          未來我會持續把學習筆記、小工具與各種有趣的作品更新在這裡。
+        </p>
+        <ul class="tag-list" aria-label="興趣與技術標籤">
+          <li>HTML / CSS</li>
+          <li>JavaScript</li>
+          <li>Git &amp; GitHub</li>
+          <li>響應式設計</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container reveal">
+      <div class="section-header">
+        <p class="section-label">PROJECTS</p>
+        <h2>作品連結</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-badge">進行中</span>
+            <span class="project-index">01</span>
+          </div>
+          <h3>個人單頁式網站</h3>
+          <p>
+            使用純 HTML、CSS 與 JavaScript 製作的響應式個人首頁，支援深淺色主題切換與流暢捲動。
+          </p>
+          <div class="project-footer">
+            <span class="project-tech">HTML · CSS · JS</span>
+            <a href="https://github.com/lliinn1106lin/my-first-site" target="_blank" rel="noopener noreferrer" class="project-link">
+              查看專案 →
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-badge project-badge-soft">規劃中</span>
+            <span class="project-index">02</span>
+          </div>
+          <h3>學習筆記與範例集</h3>
+          <p>
+            整理日常練習的小程式、介面切版實驗與踩坑紀錄，方便未來快速回顧與分享。
+          </p>
+          <div class="project-footer">
+            <span class="project-tech">Notes · Demo</span>
+            <a href="https://github.com/lliinn1106lin" target="_blank" rel="noopener noreferrer" class="project-link">
+              GitHub →
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-badge project-badge-soft">規劃中</span>
+            <span class="project-index">03</span>
+          </div>
+          <h3>日常效率小工具</h3>
+          <p>
+            為生活與工作需求打造的輕量網頁工具，開啟瀏覽器就能直接使用，免安裝。
+          </p>
+          <div class="project-footer">
+            <span class="project-tech">Web Tool</span>
+            <a href="https://github.com/lliinn1106lin" target="_blank" rel="noopener noreferrer" class="project-link">
+              敬請期待 →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container reveal">
+      <div class="contact-card">
+        <div>
+          <p class="section-label">CONTACT</p>
+          <h2>歡迎交流</h2>
+          <p class="contact-desc">
+            如果你對我的作品有興趣，或想交流技術與想法，歡迎寄信或到 GitHub 找我。
+          </p>
+        </div>
+        <div class="contact-actions">
+          <button type="button" class="btn btn-primary" id="copyEmailBtn" data-email="lliinn1106lin@gmail.com">
+            複製 Email
+          </button>
+          <a href="mailto:lliinn1106lin@gmail.com" class="btn btn-secondary">
+            寄送郵件
+          </a>
+        </div>
+        <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year"></span> lliinn1106lin</p>
+    <div class="footer-links">
+      <a href="#top">回到頂端</a>
+      <a href="https://github.com/lliinn1106lin" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
